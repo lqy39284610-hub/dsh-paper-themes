@@ -1,0 +1,43 @@
+{
+  "name": "dsh-paper-themes",
+  "version": "1.0.0",
+  "description": "Lightweight zero-polling paper & atmospheric theme pack for DeepSeek Harness (DSH), with an aged parchment book-page theme and custom background image API.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "paper",
+    "parchment",
+    "lightweight",
+    "background"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/lqy39284610-hub/dsh-paper-themes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lqy39284610-hub/dsh-paper-themes.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
