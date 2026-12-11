@@ -4,6 +4,20 @@
 
 > **零性能负担**：全程 **0 `MutationObserver`、0 `setInterval`、0 DOM 轮询**。纯靠覆写 DSH 原生 CSS 令牌（`--dsw-alias-*` / `--dsw-specific-*` / `--dsw-menu-surface-fill`）与单次挂载的悬浮面板工作，超长对话也不卡顿。
 
+## 效果预览
+
+### 旧书页（默认）
+![旧书页](./assets/parchment.png)
+
+### 雨夜松烟
+![雨夜松烟](./assets/pine.png)
+
+### 青瓷雾白
+![青瓷雾白](./assets/celadon.png)
+
+### 悬浮设置面板（`Alt + T`）
+<img src="./assets/panel.png" alt="纸韵主题设置面板" width="340" />
+
 ## 内置主题
 
 | 主题 | ID | 风格说明 |
